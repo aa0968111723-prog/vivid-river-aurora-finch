@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BucyYGg8.js";import{t}from"./utils-DojpP95n.js";var n=e();function r({className:e}){return(0,n.jsx)(`div`,{className:t(`animate-pulse rounded-md bg-line/70`,e)})}export{r as t};
